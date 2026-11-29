@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="TERRA GLOBAL - International Security Management System">
+  <title>TERRA GLOBAL | Security Management</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">🛡️</span>
+      <div>
+        <h1>TERRA GLOBAL</h1>
+        <p>International Security Management System</p>
+      </div>
+    </div>
+    <button id="menuButton" type="button">☰</button>
+  </header>
+
+  <main id="app">
+
+    <section class="welcome">
+      <h2>Security Management Dashboard</h2>
+      <p>One platform. Multiple companies. Complete security control.</p>
+    </section>
+
+    <section class="status-grid">
+      <article class="status-card">
+        <span>👮</span>
+        <h3>Security Guards</h3>
+        <p id="guardCount">0</p>
+      </article>
+      <article class="status-card">
+        <span>📍</span>
+        <h3>Patrol Checkpoints</h3>
+        <p>1–25</p>
+      </article>
+      <article class="status-card">
+        <span>📝</span>
+        <h3>Daily Reports</h3>
+        <p id="reportCount">0</p>
+      </article>
+      <article class="status-card">
+        <span>🚨</span>
+        <h3>Emergency</h3>
+        <p>Ready</p>
+      </article>
+    </section>
+
+    <section class="login-section">
+      <h2>System Access</h2>
+      <div class="access-grid">
+        <button type="button" data-page="company">🏢 Company Registration</button>
+        <button type="button" data-page="admin">🔐 Admin Login</button>
+        <button type="button" data-page="supervisor">👨‍💼 Supervisor Login</button>
+        <button type="button" data-page="guard">👮 Guard Login</button>
+      </div>
+    </section>
+
+    <section class="modules">
+      <h2>Security Management Modules</h2>
+      <div class="module-grid">
+        <button data-page="guards">👮 Guard Management</button>
+        <button data-page="attendance">🕒 Attendance & Shifts</button>
+        <button data-page="patrol">📍 Patrol & QR Checkpoints</button>
+        <button data-page="reports">📝 Daily Duty Reports</button>
+        <button data-page="incidents">🚨 Incident Reports</button>
+        <button data-page="visitors">🪪 Visitor Management</button>
+        <button data-page="vehicles">🚗 Vehicle Register</button>
+        <button data-page="evidence">📷 Photo & Video Evidence</button>
+        <button data-page="roster">📅 Duty Roster</button>
+        <button data-page="leave">🏖️ Leave & Overtime</button>
+        <button data-page="messages">💬 Messages & Notices</button>
+        <button data-page="branches">🏬 Branch & Site Management</button>
+        <button data-page="equipment">🔑 Equipment & Key Register</button>
+        <button data-page="exports">📊 Reports & Exports</button>
+        <button data-page="settings">⚙️ Settings & Languages</button>
+      </div>
+    </section>
+
+    <section id="pageContent" class="page-content">
+      <h2>Welcome to TERRA GLOBAL</h2>
+      <p>Select a module above to continue.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>TERRA GLOBAL © 2026</p>
+    <p>International Security Management Platform</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
